@@ -159,6 +159,7 @@ make clean
 
 ### Fruit-Tunes
 
+- naem by [mista_retro](https://x.com/mista_retro) !!
 - coding, ui, artwork, fonts, and the pause screen music (`assets/sfx/pause_bg.wav`) were made for this project by me me me me me me !!!!!!!!!!!!!!
 - the sound effects are by my pal [Glob](https://www.youtube.com/@Glob_melodic), lov u pal
 
