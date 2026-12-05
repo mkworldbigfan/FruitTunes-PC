@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="FruitTunes" width="128">
+  <img src="assets/icon.png" alt="FruitTunes" width="228">
 </p>
 
 <h1 align="center">Fruit-Tunes (pc edition!!)</h1>
@@ -7,6 +7,10 @@
 <p align="center">
   the pc lil bro of the nintendo 3ds one, it plays your songs, and,,, ur songs,,,,,,,, what a productive little shit
 </p>
+
+### 3DS Mirror
+
+https://github.com/mkworldbigfan/Fruit-Tunes/
 
 ---
 
