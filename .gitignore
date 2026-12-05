@@ -1,0 +1,12 @@
+/build/
+/build-linux/
+/obj/
+/FruitTunes.exe
+/data/
+*.o
+*.d
+*.map
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
